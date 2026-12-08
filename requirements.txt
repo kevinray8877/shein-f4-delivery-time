@@ -1,0 +1,8 @@
+# Tested 2026-12-07 (Linux, Python 3.12): lightgbm 4.7.0, scikit-learn 1.9.1,
+# pandas 2.1.4, numpy 1.26.4. Lower bounds below so newer Pythons install fine.
+pandas>=2.1.4
+numpy>=1.26.4
+scikit-learn>=1.9.1
+lightgbm>=4.7.0
+# Optional: only needed for `run_full.py --use-catboost`
+# catboost>=1.2
